@@ -20,3 +20,6 @@ The owner creates funded schedules, revokes revocable allocations and withdraws 
 
 ## Limitations
 Only standard, non-rebasing, non-fee-on-transfer ERC-20 tokens are supported. Malicious or pausable tokens may prevent payouts. Schedule transfer uses a linear search; very large beneficiary lists can be expensive. This is educational code, not independently audited. No Sepolia deployment is claimed.
+
+## Additional verification
+Run `node examples/reference-calculations.cjs` to check the standalone mathematical reference model. This does not execute the Solidity contract or replace the contract test suite. See [manual verification checklist](docs/manual-verification.md) for demonstration scenarios.
