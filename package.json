@@ -1,0 +1,1 @@
+{"name":"token-vesting-vault","version":"1.0.0","private":true,"scripts":{"test":"hardhat test","coverage":"hardhat coverage"},"devDependencies":{"hardhat":"2.26.3","@nomicfoundation/hardhat-toolbox":"5.0.0","@openzeppelin/contracts":"5.2.0","typescript":"5.7.3","ts-node":"10.9.2"}}
